@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rankone-lab"
+version = "0.1.0"
+description = "Toy simulation of exact rank-one inversion for nonequilibrium steady states of source-driven open quantum networks"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["rankone_lab"]
